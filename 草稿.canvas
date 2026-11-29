@@ -1,0 +1,8 @@
+{
+	"nodes":[
+		{"id":"3f0ef841654d7aae","type":"text","text":"n=5\n1 2 3 4 5\nm=3\n第一轮剩下：1 2 4 5\n第二轮剩下：2 4 5\n第三轮剩下：2 4\n第四轮剩下：4\n出圈顺序：3 1 5 2\n\n","x":-3064,"y":-9858,"width":250,"height":258},
+		{"id":"d5152ed2ba5bec2b","type":"text","text":"□3* 6528=3□* 8256\n如果□放2\n就是23 和 32\n放3 是 33 和 33\n放4 是 43 和 34\n放5 是 53 和 35\n要输出能让等式成立的□\n如果□里填d，□3和3□怎么用d写出来？\nd3 3d\nfor (int d = 0; d < 10; ++d) {\n    int x = d * 10 + 3;\n    int y = 30 + d;\n    if (x * 6528 == y * 8256)\n        std::cout << d << \" \";\n}","x":-3064,"y":-9580,"width":384,"height":400},
+		{"id":"cb17bc3b68d3d9c6","x":-3064,"y":-9160,"width":250,"height":280,"type":"text","text":"n=1\n1\n\nn=2\n2\n\nn=3\n3\n\nn=4\n5\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"}
+	],
+	"edges":[]
+}

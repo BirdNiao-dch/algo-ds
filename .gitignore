@@ -1,0 +1,32 @@
+# ===== 编译产物 =====
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.lib
+
+# ===== 构建 / 调试目录 =====
+build/
+cmake-build-*/
+Debug/
+Release/
+*.d
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.cbp
+*.depend
+*.layout
+
+# ===== Obsidian 工作区缓存（面板布局每次变，不提交）=====
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
