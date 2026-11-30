@@ -7,13 +7,23 @@
 *.so
 *.dll
 *.lib
+*.dylib
+*.so.*
 
 # ===== 构建 / 调试目录 =====
 build/
+[Bb]uild/
+[Bb]uild-*/
 cmake-build-*/
 Debug/
 Release/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+install_manifest.txt
 *.d
+*.dwo
 
 # ===== IDE =====
 .vscode/
@@ -21,6 +31,28 @@ Release/
 *.cbp
 *.depend
 *.layout
+
+# ===== 其他编译中间文件 =====
+*.slo
+*.lo
+*.gch
+*.pch
+*.ilk
+*.pdb
+*.mod
+*.smod
+*.lai
+*.la
+*.app
+
+# ===== 临时 / 缓存 / 日志 =====
+*.tmp
+*.log
+*.bak
+*.swp
+Testing/
+.cache/
+vcpkg_installed/
 
 # ===== Obsidian 工作区缓存（面板布局每次变，不提交）=====
 .obsidian/workspace.json
